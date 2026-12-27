@@ -59,8 +59,27 @@ def cell(value: str) -> str:
 
 def collect_records(skills_root: Path = SKILLS_ROOT) -> list[dict[str, str | Path]]:
     """Collect catalog records in a stable order from direct skill directories."""
+    repo_root = REPO.resolve()
+    if skills_root.is_symlink():
+        raise ValueError("Skill catalog root must not be a symlink")
+    root = skills_root.resolve()
+    if not root.is_relative_to(repo_root):
+        raise ValueError("Skill catalog root must be inside the repository")
+
+    skill_files = sorted(root.glob("*/SKILL.md"), key=lambda item: item.parent.name.lower())
+    # Validate all candidates before opening any definition. Do not follow a
+    # symlink to unrelated metadata or try to read a non-regular file.
+    for skill_file in skill_files:
+        if (
+            skill_file.is_symlink()
+            or skill_file.parent.is_symlink()
+            or not skill_file.is_file()
+            or not skill_file.resolve().is_relative_to(root)
+        ):
+            raise ValueError("Skill definition must be a regular file in a direct skill directory")
+
     records: list[dict[str, str | Path]] = []
-    for skill_file in sorted(skills_root.glob("*/SKILL.md"), key=lambda item: item.parent.name.lower()):
+    for skill_file in skill_files:
         block = frontmatter(skill_file.read_text(encoding="utf-8", errors="replace"))
         name = field(block, "name") or skill_file.parent.name
         description = field(block, "description") or "No description provided."
@@ -68,7 +87,7 @@ def collect_records(skills_root: Path = SKILLS_ROOT) -> list[dict[str, str | Pat
             {
                 "name": name,
                 "description": description,
-                "path": skill_file.relative_to(REPO),
+                "path": skill_file.relative_to(repo_root),
                 "category": category_for(name),
             }
         )
