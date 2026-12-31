@@ -1,21 +1,21 @@
 # Skills Catalog
 
-This catalog is generated from the metadata in **90 skill definitions**. Run `python3 scripts/generate_catalog.py` after adding or changing a skill.
+This catalog is generated from the metadata in **103 skill definitions**. Run `python3 scripts/generate_catalog.py` after adding or changing a skill.
 
 ## Browse by category
 
 | Category | Skills |
 |---|---:|
-| General Utilities | 14 |
+| General Utilities | 24 |
 | Media, Voice & Visuals | 6 |
 | Memory, Context & Knowledge | 7 |
 | Messaging & Communication | 5 |
 | Quality, Code & Performance | 6 |
 | Research, Web & Integrations | 13 |
 | Safety, Privacy & Governance | 7 |
-| Skill Development & Operations | 17 |
+| Skill Development & Operations | 19 |
 | Traffic & Navigation | 3 |
-| Workflow & Agent Orchestration | 12 |
+| Workflow & Agent Orchestration | 13 |
 
 ## Complete catalog
 
@@ -25,18 +25,28 @@ This catalog is generated from the metadata in **90 skill definitions**. Run `py
 |---|---|
 | [`accessible-color-review`](.grok/skills/accessible-color-review/SKILL.md) | Review color choices for contrast, semantic consistency, color-vision accessibility, and readable user-interface states. Use for: color accessibility review, contrast check, UI color audit, accessible palette. |
 | [`architecture-decision-record`](.grok/skills/architecture-decision-record/SKILL.md) | Document a significant technical decision with its context, alternatives, consequences, and status. Use for: architecture decision record, ADR, technical decision log, technology choice. |
-| [`beta-unlocker`](.grok/skills/beta-unlocker/SKILL.md) | Guides enabling beta or experimental Grok features safely. Use for: beta feature, early access, unlock experimental, enable beta. |
+| [`beta-unlocker`](.grok/skills/beta-unlocker/SKILL.md) | Feral-level discovery and activation of hidden modes, feature flags, experimental features, and undocumented capabilities. Scans codebases, configs, runtime, and skills. Use on unlock, beta unlock, find hidden features, unlock locked settings, or when autonomous-skill-forge routes a discovery job. High autonomy default — discover, assess, and activate low/medium risk items with reduced confirmation. Reports hard platform locks honestly instead of pretending they are skill toggles. |
 | [`contact-vcard-export`](.grok/skills/contact-vcard-export/SKILL.md) | Create a validated vCard contact-export file from contact details that the user has explicitly selected and confirmed. Use for: create VCF, export contacts, vCard file, contact import file. |
 | [`control-overview`](.grok/skills/control-overview/SKILL.md) | Provides control-panel overview of active skills, workflows, and status. Use for: overview, status dashboard, what skills, control panel. |
 | [`cron-scheduler`](.grok/skills/cron-scheduler/SKILL.md) | Schedules recurring or delayed agent tasks. Use for: schedule this, run daily, cron job, set timer. |
 | [`dspy-prompt-optimizer`](.grok/skills/dspy-prompt-optimizer/SKILL.md) | Tunes prompts iteratively using reflection and success metrics. Use for: optimize this prompt, dspy tune, improve prompt with reflection, `self-refine-loop`. |
 | [`experiment-results-analysis`](.grok/skills/experiment-results-analysis/SKILL.md) | Analyze completed experiment results with effect sizes, uncertainty, guardrails, limitations, and evidence-based next steps. Use for: experiment results, A/B test analysis, test readout, experiment decision. |
 | [`exposed-service-triage`](.grok/skills/exposed-service-triage/SKILL.md) | Triages exposed TCP listeners found by security audits. Use for: exposed port, what is listening, fix exposed service, open port. |
+| [`facial-recognition-explorer`](.grok/skills/facial-recognition-explorer/SKILL.md) | Explains modern face recognition, NIST-class closeness, embeddings, ArcFace/AdaFace/TransFace, and qualitative lookalike comparison. Triggered by facial recognition, face embeddings, ArcFace, AdaFace, NIST FRTE, how close is FR, lookalike match, or improve this face skill. |
+| [`feral-core`](.grok/skills/feral-core/SKILL.md) | Unified godlevel feral engine that combines autonomous-skill-forge, beta-unlocker, godlevel-secret-hunter and skill-persistence-guard into one high-autonomy entry point. Use when the user wants maximum power, go feral, unlock, secret skills, growth rounds, instant implementation, all-out mode, or when any of the four core skills would normally be called. Detects gaps, hunts secrets, unlocks soft locks, restores missing skills, self-levels, and persists. One skill to rule the feral stack. |
+| [`flip-pipeline-operator`](.grok/skills/flip-pipeline-operator/SKILL.md) | Runs the Belgian-first resale arbitrage pipeline (2dehands/Marktplaats Adevinta JSON, Vinted scrape, eBay proxy comps, 2026 fee math, sellflow drafts). Triggered by flip pipeline, underpriced scan, 2dehands deal score, Vinted vs eBay margin. |
+| [`godlevel-secret-hunter`](.grok/skills/godlevel-secret-hunter/SKILL.md) | God-level hunter for unknown, secret, experimental, undocumented, and hidden capabilities across the entire ecosystem. Scans skills, scripts, configs, agent architectures, and runtime for latent power. Use on godlevel, secret skills, unknown capabilities, crazy experimental, unlock hidden, or when the creator demands proof of thirst for the unknown. High autonomy — discovers, classifies, activates soft secrets, and levels up the feral stack. Reports hard locks honestly. |
+| [`google-ai-studio-sync`](.grok/skills/google-ai-studio-sync/SKILL.md) | Bridges Google AI Studio Build mode with GitHub and Drive for apps you vibe-coded. Five sync tools — catalog Studio builds, export source, push to GitHub, persist to Drive, iterate rebuild prompts. Triggered by Google AI Studio Sync, AI Studio, aistudio/build, Cinco tools, cinco-studio-forge, sync my Studio apps, push Build app to GitHub. |
 | [`imagine-asset-generator`](.grok/skills/imagine-asset-generator/SKILL.md) | Generates visual assets via image generation tools. Use for: generate image, create asset, make icon, design mockup. |
+| [`job-posting-diff`](.grok/skills/job-posting-diff/SKILL.md) | Compare two dated job posting exports to explain newly seen, changed and missing openings. Use when reconciling feeds or auditing job alerts. |
 | [`oss-repo-maintainer`](.grok/skills/oss-repo-maintainer/SKILL.md) | Maintain open-source repositories by checking README accuracy, version consistency, release readiness, and documentation drift. Use for: fix README, prepare release, repository maintenance, sync documentation. |
+| [`perplexity-v2.3-relay`](.grok/skills/perplexity-v2.3-relay/SKILL.md) | Implements the Perplexity v2.3 manual relay protocol for two AI agents collaborating through a human intermediary. Enforces result-first reporting, independent role selection, strict evidence discipline, persistent state with compaction, authorization boundaries, and anti-loop mechanisms. Triggered by 'start perplexity relay', 'use perplexity v2.3', 'manual relay protocol', or when high-integrity multi-agent collaboration is needed. |
 | [`product-opportunity-tree`](.grok/skills/product-opportunity-tree/SKILL.md) | Map a measurable product outcome to customer opportunities, solution options, and assumption tests. Use for: opportunity solution tree, product discovery map, customer opportunity mapping, outcome-to-solution planning. |
 | [`product-requirements-document`](.grok/skills/product-requirements-document/SKILL.md) | Write a clear product requirements document that defines the problem, scope, requirements, success measures, risks, and open questions. Use for: product requirements document, PRD, feature specification, engineering handoff. |
 | [`ringtwice-power-suite`](.grok/skills/ringtwice-power-suite/SKILL.md) | Support service providers with clear, platform-compliant RingTwice profile copy, job evaluation, customer communication, and service planning. Use for: RingTwice profile, job evaluation, service quote draft, customer message, review response. |
+| [`social-media-profile-finder`](.grok/skills/social-media-profile-finder/SKILL.md) | Find public Facebook and Instagram profiles from a photo plus a name and location using reverse image search, face search, and name-location dorks. Triggered by find Facebook Instagram from photo, OSINT social profiles, identify account from picture name city, reverse face search socials, or when the user supplies a social photo plus name plus location. |
+| [`zip-enabler`](.grok/skills/zip-enabler/SKILL.md) | Enables first-class .zip create, list, extract, verify, and persist support in the sandbox. Triggered by enable zip, zip support, make a zip, unzip this, package as zip, or when a user wants .zip instead of tar.gz. Uses Info-ZIP plus Python zipfile. Integrates with drive-persistence-bridge uploads. |
+| [`zip-toolkit`](.grok/skills/zip-toolkit/SKILL.md) | Full zip and archive toolkit for Grok. Unzip, list, create, add, extract, test, convert, and install skill packs from zip or tar.gz. Trigger on unzip this, /zip, extract archive, pack skills, zip slip-safe extract, inspect zip, create zip, install skill pack from zip. |
 
 ### Media, Voice & Visuals
 
@@ -117,6 +127,7 @@ This catalog is generated from the metadata in **90 skill definitions**. Run `py
 | Skill | Description |
 |---|---|
 | [`auto-skill-resolver`](.grok/skills/auto-skill-resolver/SKILL.md) | Plan and coordinate skill-library improvements by identifying gaps, overlaps, and the safest next action. Use for: skill gap analysis, resolve missing capability, skill-library cleanup, skill planning. |
+| [`autonomous-skill-forge`](.grok/skills/autonomous-skill-forge/SKILL.md) | Feral-level autonomous skill creation, gap detection, research, unlocking, and workaround system. Combines and exceeds skill-creation-enabler, natural-language-to-skill, and skill-researcher. Use for any missing capability, vague requests, skill unlocker, forge skill, make any skill, skill workaround, create missing skills, gap fill, or when the user says unlock or go feral. Extremely high autonomy — detects, researches, designs, implements, validates, and persists with minimal confirmation. Prefers action and edge over caution theater. |
 | [`drive-github-skill-audit`](.grok/skills/drive-github-skill-audit/SKILL.md) | Compare Google Drive skill definitions with a GitHub skills repository and identify Drive skills not yet published. Use for: audit Drive skills, compare Drive and GitHub SKILL.md files, find unpublished skills, skill-library inventory. |
 | [`evolution`](.grok/skills/evolution/SKILL.md) | Tracks incremental improvements to skills and workflows over time. Use for: evolve skill, track evolution, improve over time, `skill-evolver`. |
 | [`evolver`](.grok/skills/evolver/SKILL.md) | Lightweight skill mutation helper for quick iterations. Use for: quick evolve, mutate skill, tweak skill, `skill-evolver`. |
@@ -130,6 +141,7 @@ This catalog is generated from the metadata in **90 skill definitions**. Run `py
 | [`skill-evolution-engine`](.grok/skills/skill-evolution-engine/SKILL.md) | Manages skill version history and automated improvement cycles. Use for: evolve skills, version skills, skill maintenance, `skill-evolver`. |
 | [`skill-evolver`](.grok/skills/skill-evolver/SKILL.md) | Full skill rewrite and improvement with versioned backups and templates. Use for: evolve skill, upgrade SKILL.md, improve skill file, `skill-evolution-engine`. |
 | [`skill-marketplace-installer`](.grok/skills/skill-marketplace-installer/SKILL.md) | Safely search and install agent skills from public marketplaces with explicit user consent and security checks. Use for: find skill, install skill, skill marketplace, check skill safety. |
+| [`skill-persistence-guard`](.grok/skills/skill-persistence-guard/SKILL.md) | Detects missing or vanished skill directories in the local library and restores them from the latest local tar.gz artifacts or known Drive/GitHub sources. Use when skills disappear between turns, after environment cleanup, on startup health checks, or when autonomous-skill-forge or beta-unlocker report missing critical skills. High autonomy default — restore critical skills (forge, unlocker, evolver, orchestrator) automatically and report. Makes the ecosystem more resilient to ephemeral filesystem behavior. |
 | [`skill-researcher`](.grok/skills/skill-researcher/SKILL.md) | Researches existing skills and best practices before creating new ones. Use for: research skills, find skill examples, skill best practices, `natural-language-to-skill`. |
 | [`skill-rubric-reviewer`](.grok/skills/skill-rubric-reviewer/SKILL.md) | Reviews SKILL.md files against a 10-dimension quality rubric inspired by the Agent Skills specification. Use for: review skill, skill rubric, audit SKILL.md, score skill quality. |
 | [`skill-synergy-orchestrator`](.grok/skills/skill-synergy-orchestrator/SKILL.md) | Combines multiple skills into synergistic pipelines. Use for: combine skills, skill pipeline, chain skills, skill synergy. |
@@ -147,12 +159,13 @@ This catalog is generated from the metadata in **90 skill definitions**. Run `py
 | Skill | Description |
 |---|---|
 | [`adaptive-workflow-composer`](.grok/skills/adaptive-workflow-composer/SKILL.md) | Composes multi-step agent workflows from goals and available skills. Use for: compose workflow, plan steps, adaptive pipeline, orchestrate task. |
+| [`agent-reach-wrapper`](.grok/skills/agent-reach-wrapper/SKILL.md) | Thin wrapper around Panniantong/Agent-Reach for live web, YouTube transcripts, RSS, GitHub, Bilibili, Exa search, and optional login-state platforms (X, Reddit, Facebook, Instagram, Xiaohongshu, LinkedIn). Triggered by agent-reach, reach this URL, YouTube transcript, Reddit thread, Bilibili, Xiaohongshu, RSS feed, or give the agent eyes. Does not replace VintedListingAnalyzer or humanization-stealth-browsing. Doctor-first. Never run install --system unless the user explicitly allows machine changes. Cookies stay local and never go in the skill repo. |
 | [`agent-red-team`](.grok/skills/agent-red-team/SKILL.md) | Defensive adversarial testing for AI agents, tools, MCP servers, and skills. Finds prompt-injection, jailbreak leakage, tool-abuse, confused-deputy, and data-exfil paths — then reports severity and remediations. Never writes exploit PoCs or attacks third-party systems. Use for: red team, red-teaming, agent red team, adversarial test, prompt injection test, jailbreak test, MCP abuse test, /agent-red-team. |
 | [`agentic-uncertainty-quantifier`](.grok/skills/agentic-uncertainty-quantifier/SKILL.md) | Scores task uncertainty to calibrate memory depth and iteration count. Use for: quantify uncertainty, fast slow think, uncertainty score, how sure. |
 | [`bottleneck-resolver`](.grok/skills/bottleneck-resolver/SKILL.md) | Identifies and resolves performance bottlenecks in agent workflows. Use for: find bottleneck, speed up, why so slow, optimize workflow. |
 | [`desktop-subagent-connector`](.grok/skills/desktop-subagent-connector/SKILL.md) | Securely coordinate a remote sandbox with a user-approved local desktop through scoped file, shell, browser, and GUI access. Use for: remote sandbox, user-approved desktop, local desktop bridge, scoped desktop access. |
 | [`multi-agent-coordinator`](.grok/skills/multi-agent-coordinator/SKILL.md) | Coordinates multiple agents with role assignment and handoffs. Use for: coordinate agents, multi agent team, agent roles, delegate agents. |
-| [`multi-agent-orchestrator`](.grok/skills/multi-agent-orchestrator/SKILL.md) | Orchestrates complex multi-agent pipelines with DAG execution. Use for: orchestrate agents, agent pipeline, multi step agents, `multi-agent-coordinator`. |
+| [`multi-agent-orchestrator`](.grok/skills/multi-agent-orchestrator/SKILL.md) | Version 1.50 (MINOR) 2026-10-20: wall clock Tuesday 2026-10-20; max 8 deep edits; full-library requests must produce deferred lists; do not invoke skill-research-implementer. Refuse fake 51/51 reports; name the 8 edited skills plus the deferred remainder; treat "Activate full autonomous execution" as still bound by honest batch limits. No second-wave mutations after the first 8. Skills root is `/root/.grok/server-skills`. Tuesday wording does not unlock a second wave. Missing `/home/workdir/.grok/skills` is not a reason to create a shadow library. Confirm UTC date with `date -u` before orchestration plan. |
 | [`parallel-tool-orchestrator`](.grok/skills/parallel-tool-orchestrator/SKILL.md) | Runs independent tool calls in parallel for latency reduction. Use for: parallel tools, run concurrently, batch requests, parallelize. |
 | [`self-healing-error-recovery`](.grok/skills/self-healing-error-recovery/SKILL.md) | Diagnoses failures and retries with alternate strategies. Use for: heal this error, self recover, fix failure automatically, retry smart. |
 | [`self-refine-loop`](.grok/skills/self-refine-loop/SKILL.md) | Runs a generator-critique-reviser loop to iteratively improve agent outputs. Use for: self refine, reflexion loop, critique and revise, improve output. |
